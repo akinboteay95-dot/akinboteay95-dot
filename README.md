@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Akinbote Ayomide 👋
 
-<!--
-**akinboteay95-dot/akinboteay95-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Automation & AI Agent Developer | Claude, n8n & OpenClaw**
 
-Here are some ideas to get you started:
+![Profile views](https://komarev.com/ghpvc/?username=akinboteay95-dot&label=Profile%20views&color=0e75b6&style=flat)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build practical AI workflows and business systems with n8n, Claude AI, APIs, and webhooks — turning repetitive manual work into reliable automations.
+
+## What I do
+
+- 🤖 **AI agents & assistants** — practical agents that help with real business tasks
+- 🔄 **Workflow automation** — connecting tools and services with n8n
+- 🔌 **API & webhook integrations** — making systems talk to each other
+- ⚙️ **Business systems** — automations that save time and reduce manual work
+
+## Tools I work with
+
+- **AI:** Claude AI, OpenClaw
+- **Automation:** n8n, webhooks
+- **Integration:** REST APIs
+
+## Currently
+
+- Building practical AI workflows and business systems
+- Open to collaboration and new opportunities
+
+## Let's connect
+
+- GitHub: [@akinboteay95-dot](https://github.com/akinboteay95-dot)
+
+---
+
+*Thanks for stopping by — feel free to explore my repositories and reach out if you'd like to build something together.*
