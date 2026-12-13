@@ -4,7 +4,7 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=akinboteay95-dot&label=Profile%20views&color=0e75b6&style=flat)
 
-I build practical AI workflows and business systems with n8n, Claude AI, APIs, and webhooks — turning repetitive manual work into reliable automations.
+I build practical AI workflows and business systems with n8n, Claude AI, APIs, and webhooks — turning manual, repetitive work into reliable automated systems.
 
 ## What I do
 
@@ -26,6 +26,8 @@ I build practical AI workflows and business systems with n8n, Claude AI, APIs, a
 
 ## Let's connect
 
+- Website: [Daniel Akinbote — Shopify & Local Business Websites](https://akinboteay95-dot.github.io/)
+- Facebook: [Daniel Akinbote](https://www.facebook.com/61594774741176)
 - GitHub: [@akinboteay95-dot](https://github.com/akinboteay95-dot)
 
 ---
